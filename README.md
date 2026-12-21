@@ -1,4 +1,4 @@
-<!-- JMZ Windows player downloads v1 -->
+<!-- JMZ Windows player downloads v2 -->
 # Jombie Miner Z • Public Alpha
 
 [Download for Windows x64](https://github.com/bmartcollects/jombie-miner-z-downloads/releases/latest/download/Jombie-Miner-Z-Windows-x64.zip) · [Build ID, release notes and SHA-256](https://github.com/bmartcollects/jombie-miner-z-downloads/releases/latest) · [Previous versions](https://github.com/bmartcollects/jombie-miner-z-downloads/releases)
@@ -9,7 +9,17 @@ Survive the back roads, put the recovery truck back together and follow the brok
 
 Download the whole ZIP. Extract it to a new folder and run **Jombie Miner Z.exe** there. Keep the data folder, notices, DLL and PCK together. No editor, separate SDK or game account is required. Use the latest release notes to check the build ID shown on the title screen.
 
-Keep the old folder until you have played the update. Updates are manual. Close the game and copy your saves before switching builds. Your solo worlds are in %APPDATA%\Jombie Miner Z - Integration\worlds. Older terrain stays on its original generator. Start a new world for the ore district. Never open a newer save in an older game.
+**Coming from 9e25efe2 or another build without Updates?** Install the new ZIP manually once. Keep the old installation for recovery. Close the game and back up the entire %APPDATA%\Jombie Miner Z - Integration folder first.
+
+**Already have Updates?** Choose **Updates → Check now** at the title screen. Review the release and choose **Download update**. Finish your session, save and restart. Keep using your original executable to reopen your selected build. Update files are signed. Windows publisher signing is separate and this alpha has no Windows publisher certificate.
+
+**Set up automatic updates** lets you choose **Ask first**, **Update on restart** or **Manual checks only**. Checking at launch is optional. Use **Pin this build for co-op** to wait for friends. Review a co-op restart together. Each retained build keeps its own progress. Switching back restores that build's saves. Keep backups and start a new world for new terrain.
+
+## Play together
+
+Check the release notes for your version. Starting with 0.4.2, experimental private co-op supports a host and two guests. Match all eight characters of the title build ID. Use a trusted LAN or an existing protected private network between homes. ENet traffic is unencrypted. Never forward router ports or post invitations.
+
+Choose **Host co-op**, select the address reachable by your friends and open a world. Share the six groups privately. Guests choose **Join co-op**, enter the invitation, check the world and ask to join. Compare the four-digit request numbers before admitting anyone. The host saves the world and each returning character.
 
 ## First five minutes
 
